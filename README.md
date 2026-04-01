@@ -1,5 +1,6 @@
 # Welcome to KariPLex: a Karipuna Creole/French parallel lexical corpus
 KariPLEX is an open access comparative database containing lexemes in Karipuna French Creole and French. It provides 3551 aligned cognates in an under-researched creole language and its lexifier, facilitating lexical and phonological comparisons to analyse etymologies, sound changes and other diachronic processes. Our Karipuna data is taken from the two main publicly available fieldwork-derived sources:
+  
   Silva, G. R., Santos, G., Carvalho, A., Forte, J., & Silva, J. (2023). Dicionário online do Kheuól do Uaçá, variedades Karipuna e Galibi-Marworno. Cadernos de Linguística, 4.
   Tobler, A. W. (1987). Dicionário Crioulo Karipúna/Português Português/Crioulo Karipúna. SIL.
 
